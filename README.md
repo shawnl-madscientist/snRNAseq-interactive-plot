@@ -8,7 +8,7 @@ Filter by sex, condition, age, gene(s) and cell type, and view per-animal bars, 
 ## Requirements
 - Python >=3.10 (tested on 3.14)
 - Packages: `h5py`, `numpy`, `pandas`, `plotly`, `dash` (see `requirements.txt`)
-- The `.h5ad` data file (not included; ~1.1 GB). It must be an AnnData file with
+- The `.h5ad` data file (not included; ~1.1 GB). It must be an AnnData file (i.e. h5ac format) with
   `obs` columns `sex`, `condition`, `age`, `anno_v4`, `lineage`, `orig.ident`,
   `obsm/X_umap`, and raw counts in `X` (cells x genes, CSC format).
 
